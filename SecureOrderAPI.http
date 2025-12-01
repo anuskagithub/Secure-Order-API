@@ -1,0 +1,6 @@
+@SecureOrderAPI_HostAddress = http://localhost:5145
+
+GET {{SecureOrderAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
